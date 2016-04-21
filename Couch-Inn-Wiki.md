@@ -5,4 +5,4 @@
 
 + [SRS](https://www.dropbox.com/s/wfmanhrxt80mkje/SRS.doc?dl=0)
 
-+ [Diagrama ER](https://www.dropbox.com/s/t3y25icpytknav8/Diagrama%20ER.png?dl=0)
++ [Diseño de datos](https://www.dropbox.com/s/nd0mg2smielo92g/Dise%C3%B1o%20de%20datos.doc?dl=0) ([DiagramaER.png](https://www.dropbox.com/s/t3y25icpytknav8/Diagrama%20ER.png?dl=0))

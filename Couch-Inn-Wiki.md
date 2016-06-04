@@ -12,3 +12,39 @@
 + [Riesgos](https://www.dropbox.com/s/h5d7m0jnvi28xwa/Riesgos.doc?dl=0)
 
 + [Diseño de Interfaces](https://www.dropbox.com/s/egt4fvujjq05o6q/Dise%C3%B1o%20de%20Interfaces.doc?dl=0)
+
+## Daily Meetings
+En el presente documento se redacta los momento y situaciones de las reuniones diarias del grupo de trabajo LST – Tech para completar los requisitos que se comprometió a desarrollar el equipo.
+En función a la metodología de desarrollo Scrum, siendo esta su primera fase de demostración a cargo de Levin, Serna Ingunza designado como el Scrum Master del equipo LST – Tech, resumo como se vino dando los Daily Meetings.
+
+Se usaron distintos puntos de encuentro en las reuniones, así también se complemento con una plataforma OnLine para facilitar la organización, en ella cada uno de los integrantes contestó a las preguntas ¿Qué ha hecho desde la última reunión de sincronización? ¿Pudo hacer todo lo que tenía planeado? ¿Qué va a hacer a partir de este momento? ¿Qué impedimentos tengo y voy a tener para cumplir mis compromisos en esta iteración y en el proyecto?,  para posteriormente facilitar el desarrollo de los requisitos.
+Se encontraron pocos impedimentos en distintas situaciones de desarrollo de las historias de usuario y se descubrieron soluciones en las mismas reuniones.
+
+### Primera reunión diaria:
+En la fecha del 19 de mayo se acordó que historias de usuario deberían ser implementadas y entraría en el primer sprint, con sus respectivos puntajes: 
+
+* Como administrador quiero dar de alta un nuevo valor de 'tipo de couch' - Puntaje: 3
+* Como administrador quiero dar de baja un valor de 'tipo de couch' - Puntaje: 3
+* Como administrador quiero ver la lista de tipos de couches - Puntaje: 2
+* Como administrador quiero modificar un valor de 'tipo de couch' - Puntaje: 3
+* Como usuario registrado y administrador quiero iniciar sesión en el sistema - Puntaje: 2
+* Como usuario registrado y administrador quiero cerrar sesión - Puntaje: 1
+* Como usuario registrado y no registrado quiero ver el listado de los couches - Puntaje: 5
+* Como usuario no registrado quiero registrarme en el sistema: -  Puntaje: 3
+* Como usuario registrado quiero adquirir el servicio premium - Puntaje: 5
+
+No se tuvo ningún problema y se acordó hacer las historias 1 y 2. 
+
+### Segunda reunión diaria
+Se llevó a cabo el 22 de mayo,donde se hizo el implemento de los requisitos de la alta y baja de un tipo Couch. 
+Se decidió por implementar las historias 3,4,5 y 6.
+Se había trabajado también en la validación de los campos del tema de registrar al usuario.
+
+### Tercera reunión diaria
+El 27 de mayo se trabajó en el formulario de registro y testeo del sistema, después se habló como encarar las últimas tareas a completar.
+
+### Cuarta reunión diaria
+El 31 de mayo los impedimentos, tales como no nos cargaba bien los campos de la base de datos. Simultáneamente tuvimos una pregunta de interpretación con la historia de validación de las tarjetas de crédito, para poder adquirir el servicio premium. Se pacto en implementar una función random que simulaba al banco.
+
+### Quinta reunión diaria
+El 2 de junio nos reunimos para la última revisión del primer Scrum, y ver las soluciones implementadas a los impedimentos anteriores, también testeamos los estados de las historias para su primera demostración con el cliente. 

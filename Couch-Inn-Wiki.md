@@ -48,3 +48,22 @@ El 31 de mayo los impedimentos, tales como no nos cargaba bien los campos de la 
 
 ### Quinta reunión diaria
 El 2 de junio nos reunimos para la última revisión del primer Scrum, y ver las soluciones implementadas a los impedimentos anteriores, también testeamos los estados de las historias para su primera demostración con el cliente. 
+
+### Sexta reunión diaria
+Se presentó la primer demostración del sistema al cliente el día 4 de Junio, por el cual estuvo muy conforme con los resultados en cuanto al progreso e implementación de lo solicitado. Única nueva demanda por parte del cliente consistía en agregar un breve texto explicativo sobre los beneficios a la hora de suscribirse al servicio premium.
+
+### Septima reunión diaria
+El 9 de Junio se acordó que historias de usuario deberían ser implementadas y entrarían en el segunda demostración al cliente:
+
+* Como usuario registrado quiero recuperar mi contraseña.
+* Como usuario registrado quiero modificar los datos de mi perfil.
+* Como usuario registrado y no registrado quiero ver detalles de un couch.
+* Como usuario registrado quiero publicar un couch para que los demas usuarios se puedan alojar en él.
+* Como usuario registrado quiero deshabilitar uno de mis couches.
+* Como usuario registrado quiero eliminar uno de mis couches.
+* Como usuario registrado quiero modificar los datos de un couch propio.
+* como usuario registrado y no registrado quiero buscar un couch.
+
+### Octava reunión diaria
+
+

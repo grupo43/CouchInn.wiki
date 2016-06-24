@@ -73,5 +73,5 @@ El 16 de Junio se realizó un testeo de lo realizado hasta el momento, y surgió
 Luego se hablo sobre la planificación de las siguientes historias de usuario e implementación de las mismas.
 
 ### Novena reunión diaria
-El 23 de Junio se realizó la ultima prueba del sistema para la segunda demostración al cliente. 
+El 23 de Junio se realizó la ultima prueba del sistema para la segunda demostración al cliente. Se pulieron y modificaron ideas en cuanto a la cantidad de fotos que se pueden poner en un couch, con un mínimo de 1 y un máximo de 3. Y también se encontraron detalles faltantes durante la eliminación de un couch, en el cual se soluciono el mismo día agregándole una alerta/aviso al usuario diciendo que se eliminó correctamente el couch deseado.
 

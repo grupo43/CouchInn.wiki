@@ -49,6 +49,8 @@ El 31 de mayo los impedimentos, tales como no nos cargaba bien los campos de la 
 ### Quinta reunión diaria
 El 2 de junio nos reunimos para la última revisión del primer Scrum, y ver las soluciones implementadas a los impedimentos anteriores, también testeamos los estados de las historias para su primera demostración con el cliente. 
 
+--------------------------------------------------------------------------------------------------------------------------
+
 ### Sexta reunión diaria
 Se presentó la primer demostración del sistema al cliente el día 4 de Junio, por el cual estuvo muy conforme con los resultados en cuanto al progreso e implementación de lo solicitado. Única nueva demanda por parte del cliente consistía en agregar un breve texto explicativo sobre los beneficios a la hora de suscribirse al servicio premium.
 
@@ -64,6 +66,12 @@ El 9 de Junio se acordó que historias de usuario deberían ser implementadas y 
 * Como usuario registrado quiero modificar los datos de un couch propio.
 * como usuario registrado y no registrado quiero buscar un couch.
 
-### Octava reunión diaria
+Durante ese mismo dia, se decidió comenzar por la historia de recuperar contraseña y modificar datos del perfil.
 
+### Octava reunión diaria
+El 16 de Junio se realizó un testeo de lo realizado hasta el momento, y surgió un impedimento en cuanto a los estilos del modal que se encargaba de mostrar el texto explicativo solicitado en la suscripción premium. Y también, se habló de agregar un nuevo campo a la historia de usuario de "recuperar la contraseña", el cual consistía en agregar la contraseña actual para una mayor seguridad del usuario.
+Luego se hablo sobre la planificación de las siguientes historias de usuario e implementación de las mismas.
+
+### Novena reunión diaria
+El 23 de Junio se realizó la ultima prueba del sistema para la segunda demostración al cliente. 
 

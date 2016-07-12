@@ -51,10 +51,10 @@ El 2 de junio nos reunimos para la última revisión del primer Scrum, y ver las
 
 --------------------------------------------------------------------------------------------------------------------------
 
-### Sexta reunión diaria
+### Demo 1
 Se presentó la primer demostración del sistema al cliente el día 4 de Junio, por el cual estuvo muy conforme con los resultados en cuanto al progreso e implementación de lo solicitado. Única nueva demanda por parte del cliente consistía en agregar un breve texto explicativo sobre los beneficios a la hora de suscribirse al servicio premium.
 
-### Septima reunión diaria
+### Sexta reunión diaria
 El 9 de Junio se acordó que historias de usuario deberían ser implementadas y entrarían en el segunda demostración al cliente:
 
 * Como usuario registrado quiero recuperar mi contraseña.
@@ -68,10 +68,40 @@ El 9 de Junio se acordó que historias de usuario deberían ser implementadas y 
 
 Durante ese mismo dia, se decidió comenzar por la historia de recuperar contraseña y modificar datos del perfil.
 
-### Octava reunión diaria
+### Séptima reunión diaria
 El 16 de Junio se realizó un testeo de lo realizado hasta el momento, y surgió un impedimento en cuanto a los estilos del modal que se encargaba de mostrar el texto explicativo solicitado en la suscripción premium. Y también, se habló de agregar un nuevo campo a la historia de usuario de "recuperar la contraseña", el cual consistía en agregar la contraseña actual para una mayor seguridad del usuario.
 Luego se hablo sobre la planificación de las siguientes historias de usuario e implementación de las mismas.
 
-### Novena reunión diaria
+### Octava reunión diaria
 El 23 de Junio se realizó la ultima prueba del sistema para la segunda demostración al cliente. Se pulieron y modificaron ideas en cuanto a la cantidad de fotos que se pueden poner en un couch, con un mínimo de 1 y un máximo de 3. Y también se encontraron detalles faltantes durante la eliminación de un couch, en el cual se soluciono el mismo día agregándole una alerta/aviso al usuario diciendo que se eliminó correctamente el couch deseado.
 
+***
+
+### Demo 2
+El día 25 de Junio se realizó la segunda demostración del sistema. El cliente se encontró satisfecho con las nuevas funcionalidades del sistema y no solicitó realizar ninguna modificación.
+
+### Décima reunión diaria
+El día 1 de Julio _LST Tech_ se reunió para realizar la planificación del próximo Sprint.
+
+Se acordó implementar las siguientes historias de usuario:
+
+1. Como usuario quiero realizar una búsqueda avanzada de couches – 5 Puntos
+1. Como usuario registrado quiero solicitar alojamiento en un couch – 5 Puntos
+1. Como usuario registrado quiero aceptar una solicitud de alojamiento en mi couch para poder hospedar al usuario interesado – 5 Puntos
+1. Como usuario registrado quiero rechazar una solicitud de alojamiento en mi couch – 2 Puntos
+1. Como usuario registrado quiero calificar un couch en el que me haya hospedado – 3 Puntos
+1. Como usuario registrado quiero calificar a otro usuario que se haya alojado en mi couch – 3 Puntos
+1. Como usuario registrado quiero realizar una pregunta acerca de un couch – 2 Puntos
+1. Como usuario registrado quiero responder una pregunta que realizaron en un couch propio – 2 Puntos
+1. Como usuario registrado quiero ver mis couches – 2 Puntos
+1. Como usuario registrado quiero ver los couches en los cuales me hospedé – 3 Puntos
+1. Como administrador quiero generar el reporte de ventas premiums entre dos fechas – 3 Puntos
+1. Como usuario registrado quiero ver mis solicitudes de alojamiento pendientes – 2 Puntos
+1. Como usuario registrado quiero ver las solicitudes de alojamiento pendientes en mis couches – 2 Puntos
+
+Ese mismo día se comenzó a implementar la "búsqueda avanzada de couches".
+
+### Onceava reunión diaria
+El día 8 de Julio _LST Tech_ se reunió para discutir acerca de las funcionalidades implementadas hasta el momento (1, 2, 7, 8, 9, 11).
+
+Se decidió agregar un botón para restablecer los filtros aplicados en la búsqueda de los couches para una mejor experiencia por parte del usuario; incluir el nombre de usuario de aquel que realice/responda una pregunta al lado de la misma; y respetar el mismo diseño en el listado de couches propios/visitados que el utilizado para el listado principal. Además, se debatió acerca de la posibilidad de deshabilitar/marcar las fechas no disponibles para la reserva de un couch y así mejorar la experiencia del usuario.

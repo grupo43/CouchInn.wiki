@@ -105,3 +105,7 @@ Ese mismo día se comenzó a implementar la "búsqueda avanzada de couches".
 El día 8 de Julio _LST Tech_ se reunió para discutir acerca de las funcionalidades implementadas hasta el momento (1, 2, 7, 8, 9, 11).
 
 Se decidió agregar un botón para restablecer los filtros aplicados en la búsqueda de los couches para una mejor experiencia por parte del usuario; incluir el nombre de usuario de aquel que realice/responda una pregunta al lado de la misma; y respetar el mismo diseño en el listado de couches propios/visitados que el utilizado para el listado principal. Además, se debatió acerca de la posibilidad de deshabilitar/marcar las fechas no disponibles para la reserva de un couch y así mejorar la experiencia del usuario.
+
+### Duodécima reunión diaria
+El día 14 de Julio _LST Tech_ se reunió para concretar los últimos detalles de implementación del Sprint actual. Se identificó un problema, el rango de fechas del reporte de ventas premium no había sido bien implementado, pero se logró solucionarlo ese mismo día.
+_LST Tech_ realizará una última comprobación de calidad de todos los requisitos implementados en el Sprint actual, y cargará datos de prueba para la tercer Demo.
